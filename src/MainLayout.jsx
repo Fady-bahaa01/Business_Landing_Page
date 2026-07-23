@@ -15,16 +15,18 @@ export default function MainLayout() {
   return (
     <div className="w-full  bg-white">
       <Header />
-      <HeroPage />
-      <Counter />
-      <WhyWeAreBest />
-      <Services />
-      <Pricing />
-      <StepSection />
-      <StepsCard />
-      <Testimonial />
-      <Contact />
-      <FAQ />
+      <main>
+        <HeroPage />
+        <Counter />
+        <WhyWeAreBest />
+        <Services />
+        <Pricing />
+        <StepSection />
+        <StepsCard />
+        <Testimonial />
+        <Contact />
+        <FAQ />
+      </main>
       <Footer />
     </div>
   );

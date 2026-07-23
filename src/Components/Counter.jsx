@@ -99,9 +99,12 @@ function CounterItem({ number, suffix = "", label, isVisible, index }) {
 
   return (
     <div
-      className={`pb-2 md:pb-0 grow w-43/100 md:min-w-23/100 text-center ${
-        index !== 3 ? "border-r border-black" : ""
-      }`}
+      className={`pb-2 md:pb-0 grow w-43/100 md:min-w-23/100 text-center border-black
+    ${index === 0 ? "border-r" : ""}
+    ${index === 1 ? "md:border-r" : ""}
+    ${index === 2 ? "border-t border-r md:border-t-0" : ""}
+    ${index === 3 ? "border-t md:border-t-0" : ""}
+  `}
     >
       <h2 className="text-[40px] md:text-[54px] font-roboto text-black font-semibold">
         {count}

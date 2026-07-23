@@ -53,6 +53,7 @@ export default function Header() {
 
             <button
               onClick={() => setIsMenuOpen(true)}
+              aria-label="Open navigation menu"
               className="block md:hidden text-white cursor-pointer"
             >
               <AiOutlineMenu size={24} />
@@ -81,7 +82,11 @@ export default function Header() {
         <div className="h-18.75 px-6 flex items-center justify-between border-b border-white/20">
           <span className="text-white font-opensans text-lg">Menu</span>
 
-          <button onClick={closeMenu} className="text-white cursor-pointer">
+          <button
+            aria-label="Close navigation menu"
+            onClick={closeMenu}
+            className="text-white cursor-pointer"
+          >
             <AiOutlineClose size={24} />
           </button>
         </div>
